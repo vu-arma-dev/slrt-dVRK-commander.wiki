@@ -6,7 +6,7 @@ This page documents the main program that generates a raster trajectory scan pat
 
 The program design diagram is shown as below:
 
-![](images/force_controlled_xPC_diagram.png "xPC program diagram")
+![](./images/force_controlled_xPC_diagram.png "xPC program diagram")
 
 # 2 Installation 
 - The code is currently hosted on ARMA Lab ftp, under cleaning up stage.

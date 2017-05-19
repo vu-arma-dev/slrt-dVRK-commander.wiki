@@ -1,1 +1,1 @@
-Welcome to the slrt-dVRK-commander wiki!
+***slrt-dVRK-commander*** is developed to provide force-controlled exploration/palpation functionality using dVRK. The program is developed under Matlab Simulink Real-time environment which adds programming flexibility since the current dVRK is mainly developed under cisst and ROS.* [Model Mediated Tele Operation](model-mediated-teleoperation)* [Force-controlled Exploration using Simulink Real-time with dVRK](force-controlled-scan-xPC)

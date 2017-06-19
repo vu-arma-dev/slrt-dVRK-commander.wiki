@@ -26,7 +26,7 @@ In the current code, to calculate this transformation:
 - Make sure PSM is ready to accept command from xPC. This can be tested by running **Initialize\_PSM\_CMD.m**
 ## 3.2 Define exploration scanning areas
 - Run **DefineExplorationMapCorners.m** in the folder Model\Config_Func\, and by following the command line instructions, you can select multiple points that can be used to define a polygon. 
-- For each of the exploration map corner references saved as **MapCornersRefNameX.mat**, run **GenRasterScanPath('MapCornersReferenceNameX')**, then save the raster scan following the command line as **rasterScanNameX**. 
+- For each of the exploration map corner references saved as **MapCornersRefNameX.mat**, the script will automatically run **GenRasterScanPath('MapCornersReferenceNameX')**, then save the raster scan following the command line as **rasterScanNameX**. 
 - Then you should expect to have the 2D raster scan pattern as below: (a) is the 2D raster scan and (b) is the executed exploration by the robot to give you an idea of the reality environment.
 
 ![](./images/force_controlled_xPC_raster.png "Raster scan pattern generated")

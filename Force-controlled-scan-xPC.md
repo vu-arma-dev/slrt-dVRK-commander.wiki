@@ -58,7 +58,7 @@ The fiducial locations are needed if the exploration data is expected to be used
 
 There are four fiducials labeled in the figure of the setup, as **A**, **B**, **C**, **D**. 
 
-![](./images/fiducial_phantom.png "Fiducial locations on the kidney phantom" {width=250px})
+![](./images/fiducial_phantom.png "Fiducial locations on the kidney phantom" | medium)
 
 Run **DefineFiducialLocations('FiducialHamlyn2017VU')**
 
